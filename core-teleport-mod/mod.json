@@ -1,0 +1,11 @@
+{
+    "name": "Core Teleport Mod",
+    "displayName": "Core Teleport & Relay Network",
+    "author": "Mod Developer",
+    "description": "Adds two logistics blocks: a heavy core teleporter and relay network nodes for item transfer to/from core.",
+    "version": "1.0",
+    "minGameVersion": "157.4",
+    "main": "coreteleport.CoreTeleportMod",
+    "java": true,
+    "hidden": false
+}
